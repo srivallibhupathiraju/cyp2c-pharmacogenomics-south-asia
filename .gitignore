@@ -1,0 +1,5 @@
+data/raw/*.vcf.gz
+data/raw/*.vcf.gz.*
+data/raw/*.sequence.index
+.DS_Store
+practice/
